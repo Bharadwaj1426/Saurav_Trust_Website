@@ -1,0 +1,50 @@
+.our-story-section {
+  background-color: #ffffff;
+  padding: 50px 20px;
+  font-family: "Segoe UI", sans-serif;
+  color: #333;
+}
+
+.story-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.story-container h2 {
+  color: #4b3d8f;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.story-container p {
+  line-height: 1.7;
+  font-size: 16px;
+  margin-bottom: 18px;
+}
+
+.story-image-container {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.story-image {
+  width: 100%;
+  max-width: 900px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .story-container h2 {
+    font-size: 1.7rem;
+  }
+
+  .story-container p {
+    font-size: 15px;
+  }
+
+  .story-image {
+    width: 100%;
+  }
+}

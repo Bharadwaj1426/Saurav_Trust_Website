@@ -1,0 +1,55 @@
+.presence-section {
+  background-color: #f1f1f8;
+  padding: 50px 20px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.presence-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.map-container {
+  flex: 1;
+  min-width: 300px;
+}
+
+.map-image {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.text-content {
+  flex: 1;
+  min-width: 300px;
+}
+
+.text-content h2 {
+  color: #4b3d8f;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.text-content p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #333;
+  margin-bottom: 16px;
+}
+
+.text-content ul {
+  margin-left: 20px;
+  margin-bottom: 20px;
+}
+
+.text-content li {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+  list-style-type: disc;
+}

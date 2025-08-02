@@ -1,0 +1,47 @@
+.ungoals-container {
+  padding: 40px;
+  background-color: #f5f6fa;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.ungoals-container h1 {
+  font-size: 24px;
+  color: #3b3b78;
+  margin-bottom: 30px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  justify-content: center;
+}
+
+.goal-card {
+  background-color: white;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.goal-card:hover {
+  transform: scale(1.05);
+}
+
+.goal-icon {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.goal-number {
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.goal-title {
+  font-size: 14px;
+  color: #555;
+}

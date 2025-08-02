@@ -1,0 +1,46 @@
+
+.our-work-section {
+  padding: 50px 50px;
+  background-color: #fff;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #4b3f85;
+  margin-bottom: 30px;
+}
+
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.work-card {
+  background-color: #f3f3f9;
+  border-radius: 15px;
+  padding: 25px 20px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  transition: transform 0.3s ease;
+}
+
+.work-card:hover {
+  transform: translateY(-5px);
+}
+
+.work-icon {
+  font-size: 30px;
+  color: #6236ff;
+}
+
+.work-title {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #222;
+  max-width: 180px;
+}

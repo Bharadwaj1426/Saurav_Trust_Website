@@ -1,0 +1,164 @@
+.saath-container {
+  position: relative;
+  background-image: url('./Home_img.jpg'); /* Replace with your image */
+  background-size: cover;
+  background-position: center;
+  height: 130vh;
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  align-items: center;
+  padding: 60px;
+  box-sizing: border-box;
+}
+
+.overlay-content {
+  max-width: 50%;
+  background: rgba(0, 0, 0, 0.4); /* Subtle dark overlay */
+  padding: 30px;
+  border-radius: 8px;
+}
+
+.saath-title {
+  font-size: 3.5rem;
+  font-weight: bold;
+}
+
+.title-underline {
+  width: 60px;
+  height: 3px;
+  background-color: white;
+  border: none;
+  margin: 10px 0 20px 0;
+}
+
+.saath-subtitle {
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.saath-description {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #dddddd;
+  margin-bottom: 30px;
+}
+
+.view-more-button {
+  background-color: #fca728;
+  color: white;
+  border: none;
+  padding: 15px 35px;
+  border-radius: 30px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.view-more-button:hover {
+  background-color: #e8960a;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  font-size: 30px;
+  transform: translateY(-50%);
+  color: white;
+  border: 2px solid white;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  text-align: center;
+  line-height: 36px;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* -----------------------------------
+   ✅ RESPONSIVE BREAKPOINTS
+----------------------------------- */
+
+@media (max-width: 1024px) {
+  .saath-title {
+    font-size: 2.8rem;
+  }
+
+  .saath-subtitle {
+    font-size: 1.3rem;
+  }
+
+  .saath-description {
+    font-size: 1rem;
+  }
+
+  .overlay-content {
+    max-width: 65%;
+  }
+}
+
+@media (max-width: 768px) {
+  .saath-container {
+    padding: 40px 20px;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .overlay-content {
+    max-width: 90%;
+    max-height: 90%;
+    padding: 20px;
+  }
+
+  .saath-title {
+    font-size: 2.2rem;
+  }
+
+  .saath-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .saath-description {
+    font-size: 0.95rem;
+  }
+
+  .view-more-button {
+    padding: 12px 28px;
+    font-size: 1rem;
+  }
+
+  .arrow {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .saath-title {
+    font-size: 1.8rem;
+  }
+
+  .saath-subtitle {
+    font-size: 1rem;
+  }
+
+  .saath-description {
+    font-size: 0.9rem;
+  }
+
+  .view-more-button {
+    padding: 10px 25px;
+    font-size: 0.95rem;
+  }
+}
+
+
+/* .arrow.left {
+  left: 20px;
+}
+
+.arrow.right {
+  right: 20px;
+} */
+
